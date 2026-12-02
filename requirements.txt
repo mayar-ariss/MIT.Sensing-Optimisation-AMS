@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+geopandas
+shapely
+networkx
+folium
+branca
+osmnx
+geojson
+# traj_dist: install from https://github.com/bguillouet/traj-dist (Python 3.8, needs Cython)

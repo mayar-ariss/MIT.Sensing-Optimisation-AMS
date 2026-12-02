@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+# outputs written by fixed_modes_opt.ipynb
+tramlinks.csv
+nodelinks.csv
+count_tram_links.csv

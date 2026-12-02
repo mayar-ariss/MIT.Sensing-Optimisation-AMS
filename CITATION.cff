@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "MIT.Sensing-Optimisation-AMS"
+type: software
+authors:
+  - family-names: Ariss
+    given-names: Mayar
+license: MIT
+version: "1.0"
+repository-code: "https://github.com/mayar-ariss/MIT.Sensing-Optimisation-AMS"
+preferred-citation:
+  type: article
+  title: "Drive-by Environmental Sensing Strategy to Reach Optimal and Continuous Spatio-Temporal Coverage Using Local Transit Network"
+  authors:
+    - family-names: Ariss
+      given-names: Mayar
+    - family-names: Wang
+      given-names: An
+    - family-names: Sabouri
+      given-names: Sadegh
+    - family-names: Duarte
+      given-names: Fabio
+    - family-names: Ratti
+      given-names: Carlo
+  journal: "Transportation Research Record: Journal of the Transportation Research Board"
+  volume: 2678
+  issue: 11
+  start: 2060
+  end: 2074
+  year: 2024
+  doi: "10.1177/03611981241247051"
